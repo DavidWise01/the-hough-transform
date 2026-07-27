@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1665
+slug  : the-hough-transform
+seal  : 2fc3d66549024dc9aba4630d90079e4c23f84e1283331f57ed1e473458238947
+prev  : 1e636500ccb999bdd9311c226cd4579df0938ba552ce72249daab2d504c4d2fe
+link  : 55a022d7e2c37d22ca1d0bb9808917a1af911e674a3d8c7ab4beeb2b8a9a0df4
+head  : 38cb4bf34815282c96c05012ad7f74afd9d5757c8530e81336b009fcd61594aa
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
